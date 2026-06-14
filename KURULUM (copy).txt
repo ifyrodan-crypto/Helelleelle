@@ -1,0 +1,80 @@
+══════════════════════════════════════
+     RODAN BOT — TERMUX KURULUM
+══════════════════════════════════════
+
+1. Termux'u güncelle:
+   pkg update && pkg upgrade
+
+2. Python kur:
+   pkg install python
+
+3. pip güncelle:
+   pip install --upgrade pip
+
+4. discord.py kur:
+   pip install discord.py
+
+5. Token'ı ayarla:
+   bot.py dosyasını aç, şu satırı bul:
+   TOKEN = "BURAYA_TOKEN_YAZ"
+   Oraya Discord bot token'ını yaz.
+
+6. Botu çalıştır:
+   python bot.py
+
+══════════════════════════════════════
+     DISCORD TOKEN NASIL ALINIR?
+══════════════════════════════════════
+
+1. https://discord.com/developers/applications adresine git
+2. "New Application" → İsim ver → Oluştur
+3. Sol menüden "Bot" → "Add Bot"
+4. "Reset Token" → Token'ı kopyala
+5. "Privileged Gateway Intents" bölümünde:
+   ✅ Presence Intent
+   ✅ Server Members Intent
+   ✅ Message Content Intent
+   → Hepsini aç ve kaydet
+
+6. Botu sunucuya eklemek için:
+   OAuth2 → URL Generator → 
+   Scopes: bot, applications.commands
+   Permissions: Administrator
+   → Linki kopyala ve sunucuna ekle
+
+══════════════════════════════════════
+     KOMUTLAR
+══════════════════════════════════════
+
+Prefix: ! (örn: !ping, !yardım)
+
+🛡️ MODERASyon:
+  !kick @üye [sebep]   → Kick at
+  !ban @üye [sebep]    → Ban at
+  !unban [ID]          → Unban
+  !mute @üye [dakika]  → Sustur
+  !unmute @üye         → Susturmayı kaldır
+  !clear [sayı]        → Mesaj sil (max 100)
+  !yavaş [saniye]      → Yavaş mod
+  !kilit               → Kanalı kilitle
+  !açkilit             → Kanalı aç
+
+🎉 EĞLENCE:
+  !zar [max]           → Zar at
+  !yazıtura            → Yazı ya da tura
+  !8ball [soru]        → Sihirli 8 top
+  !şaka                → Rastgele şaka
+  !sayı [min] [max]    → Rastgele sayı
+  !avatar [@üye]       → Avatar göster
+  !sahte               → Sahte kişi üret
+
+ℹ️ BİLGİ:
+  !ping                → Bot gecikmesi
+  !sunucu              → Sunucu bilgisi
+  !kullanıcı [@üye]    → Üye bilgisi
+  !rol @rol            → Rol bilgisi
+  !botbilgi            → Bot hakkında
+  !uptime              → Çalışma süresi
+  !yardım              → Bu liste
+
+══════════════════════════════════════
